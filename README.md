@@ -26,28 +26,6 @@ JOB TRACKER
        └─ Update status
 ```
 
-## What was kept from the original project
-
-- JWT login/register
-- MongoDB + Mongoose
-- React + Vite frontend
-- Express REST API
-- Search/filter UI
-- Application status values: Applied, Screening, Interview, Offer, Rejected
-- Responsive UI styling
-- AI Job Description Analyzer with OpenAI + local fallback
-
-## What changed
-
-The original dashboard allowed a normal user to add/edit/delete their own jobs. The project now follows the intended architecture:
-
-- **Admin only:** create, edit, publish/hide and delete jobs.
-- **User only:** browse/search/filter published jobs and apply.
-- **User:** view their own applications and current status.
-- **Admin:** view all applications and update application status.
-- Users can never create jobs through the frontend, and backend admin middleware protects the API as well.
-- A separate `Application` collection connects users to jobs.
-
 ## Requirements
 
 - Node.js 18+
